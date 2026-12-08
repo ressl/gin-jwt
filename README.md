@@ -272,3 +272,11 @@ Use these options for setting the JWT in a cookie. See the Mozilla [documentatio
 2. IdentityHandler: extracts identity from claims. 
 3. Authorizator: receives identity and handles authorization logic.
 4. Unauthorized: handles unauthorized logic.
+
+---
+
+<!-- ressl-footer -->
+**Robert Ressl** · [ressl.ch](https://ressl.ch) · [@ressl](https://github.com/ressl)
+
+If this project is useful to you, consider supporting development: [Buy Me a Coffee](https://buymeacoffee.com/ressl).
+
